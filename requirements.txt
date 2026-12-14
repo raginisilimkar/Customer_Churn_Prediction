@@ -1,0 +1,36 @@
+
+# Data manipulation
+pandas
+numpy
+
+# Data visualisation
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+imbalanced-learn
+xgboost
+
+# Explainable AI
+shap
+
+# Survival Analysis
+lifelines
+
+# Data Drift Monitoring
+evidently
+
+# Application Development
+streamlit
+
+# Model Saving
+joblib
+
+# Research and Development
+jupyter
+ipykernel
+
+# Testing
+pytest

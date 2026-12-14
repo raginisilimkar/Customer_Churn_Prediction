@@ -1,0 +1,55 @@
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Test and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated datasets
+data/processed/*
+!data/processed/.gitkeep
+
+# Generated model files
+models/*.joblib
+models/*.pkl
+models/*.h5
+
+# Generated reports
+reports/figures/*
+reports/experiment_results/*
+!reports/figures/.gitkeep
+!reports/experiment_results/.gitkeep
+
+# Keep raw data private until explicitly reviewed
+data/raw/*
+!data/raw/.gitkeep
