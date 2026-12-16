@@ -1,0 +1,4 @@
+Contract,Customer_Count,Churn_Events,Median_Survival_Months
+Month-to-month,3875,1655,35.0
+One year,1473,166,inf
+Two year,1695,48,inf

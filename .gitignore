@@ -9,11 +9,12 @@ __pycache__/
 *.py[cod]
 *.pyo
 
-# Jupyter
+# Jupyter temporary files
 .ipynb_checkpoints/
 
 # Environment variables and secrets
 .env
+.streamlit/secrets.toml
 
 # IDE
 .vscode/
@@ -23,10 +24,8 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Logs
+# Logs and temporary files
 *.log
-
-# Temporary files
 *.tmp
 *.bak
 
@@ -35,21 +34,10 @@ Thumbs.db
 .coverage
 htmlcov/
 
-# Generated datasets
-data/processed/*
-!data/processed/.gitkeep
+# Keep application-required models, datasets and reports
+# Do not ignore models/, data/processed/, or reports/
+# because the Streamlit dashboard uses these files.
 
-# Generated model files
-models/*.joblib
-models/*.pkl
-models/*.h5
-
-# Generated reports
-reports/figures/*
-reports/experiment_results/*
-!reports/figures/.gitkeep
-!reports/experiment_results/.gitkeep
-
-# Keep raw data private until explicitly reviewed
+# Keep raw dataset private
 data/raw/*
 !data/raw/.gitkeep

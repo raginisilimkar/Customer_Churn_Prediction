@@ -1,0 +1,61 @@
+Feature,Mean_Absolute_SHAP
+num__IsMonthToMonth,0.75320226
+num__tenure,0.46111387
+cat__OnlineSecurity_No,0.22736509
+num__HasFiberOptic,0.20823906
+num__AverageHistoricalMonthlyCharge,0.19046439
+num__MonthlyCharges,0.1892811
+num__UsesElectronicCheck,0.1747386
+num__TotalCharges,0.1682008
+cat__TechSupport_No,0.14688665
+cat__PaperlessBilling_No,0.11391906
+cat__MultipleLines_No,0.10562862
+cat__Contract_One year,0.09844282
+cat__Contract_Two year,0.09675733
+num__HasSupportServices,0.075664416
+cat__OnlineBackup_No,0.0722132
+num__HistoricalRevenueProxy,0.07079227
+cat__Dependents_No,0.04588142
+num__SeniorCitizen,0.043395724
+cat__StreamingMovies_Yes,0.04206426
+cat__StreamingTV_Yes,0.031278465
+cat__PaymentMethod_Mailed check,0.019703198
+cat__gender_Female,0.019265264
+num__AdditionalServicesCount,0.018980972
+cat__PhoneService_No,0.018852618
+cat__StreamingMovies_No,0.018136777
+cat__PaymentMethod_Bank transfer (automatic),0.014391381
+cat__PaymentMethod_Credit card (automatic),0.013605382
+cat__TenureGroup_Established,0.011224379
+cat__StreamingTV_No,0.008920586
+cat__Partner_No,0.008887619
+cat__MonthlyChargeGroup_Medium,0.005898771
+cat__MultipleLines_Yes,0.005468119
+cat__MonthlyChargeGroup_High,0.0035050139
+cat__InternetService_DSL,0.0033703304
+cat__OnlineBackup_Yes,0.0026231122
+cat__DeviceProtection_No,0.0016150692
+cat__TechSupport_Yes,0.0013370039
+cat__TenureGroup_Early,0.0011104618
+cat__Partner_Yes,0.0
+cat__InternetService_Fiber optic,0.0
+cat__MultipleLines_No phone service,0.0
+cat__gender_Male,0.0
+cat__Dependents_Yes,0.0
+cat__PhoneService_Yes,0.0
+cat__OnlineSecurity_Yes,0.0
+cat__OnlineSecurity_No internet service,0.0
+cat__InternetService_No,0.0
+cat__StreamingTV_No internet service,0.0
+cat__OnlineBackup_No internet service,0.0
+cat__DeviceProtection_No internet service,0.0
+cat__DeviceProtection_Yes,0.0
+cat__TechSupport_No internet service,0.0
+cat__Contract_Month-to-month,0.0
+cat__StreamingMovies_No internet service,0.0
+cat__PaymentMethod_Electronic check,0.0
+cat__PaperlessBilling_Yes,0.0
+cat__TenureGroup_New,0.0
+cat__TenureGroup_Loyal,0.0
+cat__MonthlyChargeGroup_Low,0.0
+cat__MonthlyChargeGroup_Very High,0.0

@@ -1,0 +1,5 @@
+Value_Category,Customer_Count,Average_Historical_Revenue,Churned_Customers,Average_Churn_Probability,Actual_Churn_Rate
+Low Value,353,142.09079320113315,172,58.78,48.73
+Medium Value,352,850.3032670454545,75,37.74,21.31
+High Value,352,2240.7335227272724,82,36.56,23.3
+Very High Value,352,5575.713494318182,45,25.78,12.78

@@ -1,0 +1,5 @@
+Risk_Category,Customer_Count,Average_Churn_Probability,Actual_Churned,Actual_Churn_Rate
+Low,587,8.64,28,4.77
+Medium,259,36.88,53,20.46
+High,299,63.5,114,38.13
+Critical,264,84.74,179,67.8

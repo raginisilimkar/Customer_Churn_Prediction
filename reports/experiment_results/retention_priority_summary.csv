@@ -1,0 +1,5 @@
+Retention_Priority,Customer_Count,Average_Churn_Probability,Average_Recommendations
+High Priority,299,63.50301718394648,4.217391304347826
+Immediate Attention,264,84.73592795454546,5.6477272727272725
+Moderate Priority,259,36.88018212741312,2.8957528957528957
+Routine Monitoring,587,8.639136187512777,1.5621805792163543

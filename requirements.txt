@@ -1,36 +1,45 @@
 
-# Data manipulation
-pandas
-numpy
+# # Data manipulation
+# pandas
+# numpy
 
-# Data visualisation
-matplotlib
-seaborn
-plotly
+# # Data visualisation
+# matplotlib
+# seaborn
+# plotly
 
-# Machine Learning
-scikit-learn
-imbalanced-learn
-xgboost
+# # Machine Learning
+# scikit-learn
+# imbalanced-learn
+# xgboost
 
-# Explainable AI
-shap
+# # Explainable AI
+# shap
 
-# Survival Analysis
-lifelines
+# # Survival Analysis
+# lifelines
 
-# Data Drift Monitoring
-evidently
+# # Data Drift Monitoring
+# evidently
 
-# Application Development
-streamlit
+# # Application Development
+# streamlit
 
-# Model Saving
-joblib
+# # Model Saving
+# joblib
 
-# Research and Development
-jupyter
-ipykernel
+# # Research and Development
+# jupyter
+# ipykernel
 
-# Testing
-pytest
+# # Testing
+# pytest
+
+streamlit==1.68.0
+pandas==2.3.3
+numpy==2.5.5
+scikit-learn==1.10.0
+xgboost==3.4.1
+joblib==1.6.0
+matplotlib==3.10.7
+plotly==5.24.1
